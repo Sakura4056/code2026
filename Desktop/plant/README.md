@@ -2,6 +2,12 @@
 
 一个基于 Spring Boot + Vue 3 的植物养护管理系统，帮助用户管理植物、制定养护计划、记录成长历程。
 
+![Java](https://img.shields.io/badge/Java-8+-orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.7-brightgreen)
+![Vue](https://img.shields.io/badge/Vue-3-4FC08D)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-blue)
+![License](https://img.shields.io/badge/License-MIT-blue)
+
 ## 项目结构
 
 ```
@@ -40,27 +46,21 @@ mysql -u root -p < schema.sql
 
 ### 启动服务
 
-#### 方式1：一键启动（推荐）
-
-```bash
-restart.bat
-```
-
-#### 方式2：分别启动
+#### 方式1：分别启动（推荐）
 
 **后端**:
 ```bash
 cd plant-backend
-start.bat
+mvn spring-boot:run
 ```
 
 **前端**:
 ```bash
 cd plant-frontend
-start.bat
+npm run dev
 ```
 
-详细说明请查看 [启动服务指南](./START_SERVICES.md)
+详细说明请查看 [部署指南](./docs/DEPLOYMENT.md#启动服务)
 
 ## 功能特性
 
