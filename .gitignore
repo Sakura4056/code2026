@@ -11,6 +11,13 @@ node_modules/
 # 环境变量文件
 .env.development
 .env.production
+.env.local
+.env.*.local
+
+# 用户上传的运行时文件（FileController 写入 user.dir/files/）
+files/
+upload/
+uploads/
 
 # 日志文件
 logs/
@@ -25,6 +32,9 @@ temp/
 *.swp
 *.swo
 *~
+
+# 本地备份目录
+backup/
 
 # 其他
 .DS_Store
